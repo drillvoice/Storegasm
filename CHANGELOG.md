@@ -11,6 +11,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
+## [2.4.2] - 2026-12-21
+
+### Fixed
+- **Security updates.** Upgraded the sign-in library (Better Auth 1.7.31) to close a flaw that could let someone sign in as another user, and Next.js to 16.5.3 to close a middleware bypass and a denial-of-service issue. Zod and the rest of the dependency tree are refreshed to their patched releases.
+
 ## [2.4.1] - 2026-09-25
 
 ### Changed
